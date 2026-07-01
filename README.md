@@ -172,4 +172,4 @@ This project demonstrates practical experience with:
 
 ## 📄 License
 
-This project is developed for educational purposes as part of a DevOps learning journey and portfolio.
+This project is developed for educational purposes as part of my learning journey and portfolio.
